@@ -17,7 +17,22 @@ I aim to develop strong skills in programming and problem-solving while explorin
 
 ---
 
-## 💻 Skills (Optional but recommended)
+## 💻 Skills
+
+🔐 Featured Project
+RAKSHA KOSH
+
+Four-layer file security portal — Built with team Cagey Cryptics 🏆 3rd Place @ Cyber Carnival 2026, VIT Bhopal
+
+A full-stack secure file analysis system featuring:
+
+🔬 Magic Bytes Validation — file type verification at the byte level
+🧠 Deep Content Analysis — intelligent scanning of file internals
+🗂️ Metadata Forensics — hidden data extraction & analysis
+🦠 VirusTotal Multi-Engine AV Scan — real-time threat intelligence
+
+React/Vite · Node.js/Express · MongoDB · AES-256-CBC · JWT · VirusTotal API v3
+
 
 ![Typing](https://readme-typing-svg.herokuapp.com/?lines=Aspiring+Developer;Learning+Everyday)  
 
